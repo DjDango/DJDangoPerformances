@@ -8,3 +8,6 @@ body {
 .icons{
   text-align: center;
 }
+img {
+  transform: scale(0.5);
+}
