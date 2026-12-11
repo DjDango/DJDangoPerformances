@@ -10,5 +10,6 @@ body {
 }
 
 img {
-  transform: scale(0.5);
+  width: 50%;
+  height: 50%;
 }
